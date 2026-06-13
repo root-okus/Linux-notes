@@ -49,28 +49,28 @@ sed "s/oldword/newword/g"
 **All the wildcards are here. It's easier show than explain**
 ## `*`
 be careful the `*` matches any part of the filename except for `/` or a leading `.` character
-	`hacker@dojo:~$ touch file_a 
-	`hacker@dojo:~$ touch file_b 
-	`hacker@dojo:~$ touch file_c 
-	`hacker@dojo:~$ ls file_a file_b file_c 
-	`hacker@dojo:~$ echo Look: file_* 
-	`Look: file_a file_b file_c
-	`hacker@dojo:~$ echo ONE: /ho*/*ck* 
-	`ONE: /home/hacker 
-	`hacker@dojo:~$ echo TWO: /*/hacker 
-	`TWO: /home/hacker 
-	`hacker@dojo:~$ echo THREE: ../* 
+	`hacker@dojo:~$ touch file_a`
+	`hacker@dojo:~$ touch file_b`
+	`hacker@dojo:~$ touch file_c`
+	`hacker@dojo:~$ ls file_a file_b file_c`
+	`hacker@dojo:~$ echo Look: file_*`
+	`Look: file_a file_b file_c`
+	`hacker@dojo:~$ echo ONE: /ho*/*ck*` 
+	`ONE: /home/hacker`
+	`hacker@dojo:~$ echo TWO: /*/hacker` 
+	`TWO: /home/hacker` 
+	`hacker@dojo:~$ echo THREE: ../*` 
 	`THREE: ../hacker`
 ## `?`
 the shell will treat it as a **single-character** wildcard
-`hacker@dojo:~$ touch file_a 
-`hacker@dojo:~$ touch file_b 
-`hacker@dojo:~$ touch file_cc 
-`hacker@dojo:~$ ls file_a file_b file_cc 
-`hacker@dojo:~$ echo Look: file_? 
-`Look: file_a file_b 
-`hacker@dojo:~$ echo Look: file_?? 
-`Look: file_cc
+`hacker@dojo:~$ touch file_a`
+`hacker@dojo:~$ touch file_b` 
+`hacker@dojo:~$ touch file_cc` 
+`hacker@dojo:~$ ls file_a file_b file_cc` 
+`hacker@dojo:~$ echo Look: file_?` 
+`Look: file_a file_b` 
+`hacker@dojo:~$ echo Look: file_??`
+`Look: file_cc`
 ## []
 `[]` is a wildcard for some subset of potential characters, specified within the brackets. For example, `[xyz]` will match the character `x`, `y`, or `z`. For example:
 `hacker@dojo:~$ touch file_a 
